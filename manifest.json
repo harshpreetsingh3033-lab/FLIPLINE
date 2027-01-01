@@ -34,14 +34,14 @@
   ],
   "screenshots": [
     {
-      "src": "flipline-gameplay-screenshot.png",
+      "src": "flipline-gameplay-screenshot-1.png",
       "sizes": "642x1319",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "FLIPLINE gameplay"
     },
     {
-      "src": "flipline-gameover-screenshot.png",
+      "src": "flipline-gameover-screenshot-1.png",
       "sizes": "642x1319",
       "type": "image/png",
       "form_factor": "narrow",

@@ -4,6 +4,8 @@
   "name": "FLIPLINE",
   "short_name": "FLIPLINE",
   "description": "Three lanes. One survivor. An addictive arcade challenge.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "/FLIPLINE/",
   "scope": "/FLIPLINE/",
   "display": "standalone",
@@ -24,10 +26,26 @@
       "purpose": "any"
     },
     {
-      "src": "flipline-icon-512.png",
+      "src": "flipline-icon-512-1.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "flipline-gameplay-screenshot.png",
+      "sizes": "642x1319",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "FLIPLINE gameplay"
+    },
+    {
+      "src": "flipline-gameover-screenshot.png",
+      "sizes": "642x1319",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "FLIPLINE game over screen"
     }
   ]
 }

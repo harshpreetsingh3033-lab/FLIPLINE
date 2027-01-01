@@ -1110,5 +1110,16 @@ function gameLoop(timestamp){
 requestAnimationFrame(gameLoop);
 
 </script>
+  
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("FLIPLINE offline support enabled"))
+      .catch(error => console.error("Service worker error:", error));
+  });
+}
+</script>
+  
 </body>
 </html>

@@ -1,0 +1,13 @@
+
+{
+  "id": "/FLIPLINE/",
+  "name": "FLIPLINE",
+  "short_name": "FLIPLINE",
+  "description": "Three lanes. One survivor. An addictive arcade challenge.",
+  "start_url": "/FLIPLINE/",
+  "scope": "/FLIPLINE/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050812",
+  "theme_color": "#050812"
+}
